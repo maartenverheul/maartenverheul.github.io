@@ -1,1 +1,8 @@
 @import "tailwindcss";
+
+@layer utilities {
+  .bg-gradient-1 {
+    background: #40454a;
+    background: linear-gradient(31deg, rgba(64, 69, 74, 1) 0%, rgba(71, 76, 83, 1) 41%, rgba(111, 121, 135, 1) 100%);
+  }
+}
